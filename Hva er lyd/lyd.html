@@ -5,24 +5,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hva er lyd?</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            max-width: 80%;
+            gap: 30px;
+        }
+
+        .lydbolger {
+            text-align: center;
+            max-width: 30%;
+            line-height: 30px;
+            background-color: hsla(47, 88%, 63%, 0.75);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .frekvens {
+            text-align: center;
+            max-width: 30%;
+            line-height: 30px;
+            background-color: hsla(47, 88%, 63%, 0.75);
+            padding: 10px;
+            border-radius: 10px;
+        }
+
+        .fullpage_video {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            z-index: -10;
+            video{
+                display: block;
+                width: 100%;
+            }
+        }
+    </style>
 </head>
 
 <body>
+    <div class="fullpage_video">
+        <video src="../bilder/neon-sound-wave.webm" autoplay muted loop></video>
+    </div>
     <section>
         <h1>Hva er lyd?</h1>
-        <h2>Lydbølger</h2>
-        <p>
-            Lyd oppstår når noe vibrer. Når man snakker, vibrerer stemmebåndene dine og lager små endringer i
-            lufttrykket.
-            Disse endringene sprer seg gjennom luften som lydbølger, og når de når øret, hører du lyd.
-        </p>
-        <h2>Frekvens</h2>
-        <p>
-            Frekvens handler om hvor raskt bølgen svinger, og bestemmer om tonen er lys eller dyp. Dette måles gjennom
-            hertz.
-            Amplitude handler om hvor store svingningene er, og påvirker hvor sterk lyden høres ut.
-        </p>
-    </section>
-</body>
-
-</html>
+        <div class="lydbolger">
+            <h2>Lydbølger</h2>
+            <p>
+                Lyd oppstår når noe vibrer. Når man snakker, vibrerer stemmebåndene dine og lager små endringer i
+                lufttrykket.
+                Disse endringene sprer seg gjennom luften som lydbølger, og når de når øret, hører du lyd.
+                Vanligvis hører mennesker kun frekvenser fra omtrent mellom 20 hertz til 20 000 hertz, mens lyden
+                beveger seg gjennom luften i cirka 340 meter i sekundet.
+            </p>
+        </div>
+        <div class="frekvens">
+            <h2>Frekvens</h2>
+            <p>
+                Frekvens handler om hvor raskt bølgen svinger, og bestemmer om tonen er lys eller dyp. Dette måles
+                gjennom
+                hertz.
+                Amplitude handler om hvor store svingningene er, og påvirker hvor sterk lyden høres ut.
+            </p>
+        </div>
